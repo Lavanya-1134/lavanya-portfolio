@@ -1,0 +1,59 @@
+@import "tailwindcss";
+
+@theme {
+  --color-blue-300: #7dd3fc;
+  --color-blue-400: #38bdf8;
+  --color-blue-500: #0ea5e9;
+  --color-blue-600: #0284c7;
+  --color-purple-300: #67e8f9;
+  --color-purple-400: #22d3ee;
+  --color-purple-500: #0891b2;
+  --color-purple-600: #0e7490;
+  --color-pink-500: #0369a1;
+  --color-violet-100: #cffafe;
+  --color-violet-300: #67e8f9;
+  --color-violet-400: #22d3ee;
+  --color-violet-500: #0891b2;
+  --color-violet-600: #0e7490;
+  --color-gray-200: #e2e8f0;
+  --color-gray-300: #cbd5e1;
+  --color-gray-400: #94a3b8;
+  --color-gray-500: #64748b;
+}
+
+@keyframes spinSlow {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.animate-spin-slow {
+  animation: spinSlow 20s linear infinite;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: #060b14;
+  color: #f1f5f9;
+  overflow-x: hidden;
+}
+
+.portfolio-shell {
+  background-color: #060b14;
+  background-image:
+    radial-gradient(circle at 10% 8%, rgba(14, 116, 144, 0.22), transparent 26rem),
+    radial-gradient(circle at 88% 30%, rgba(2, 132, 199, 0.16), transparent 30rem),
+    radial-gradient(circle at 42% 78%, rgba(8, 145, 178, 0.12), transparent 28rem),
+    linear-gradient(180deg, #07101d 0%, #060b14 38%, #081321 72%, #060b14 100%);
+}
+
+::selection {
+  background: rgba(34, 211, 238, 0.28);
+  color: #ecfeff;
+}
