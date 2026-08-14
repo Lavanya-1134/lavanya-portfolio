@@ -6,7 +6,7 @@ import Image from "next/image";
 export default function Hero() {
     return (
         <section className="relative min-h-screen pt-28 md:pt-32 overflow-hidden flex items-center py-20">
-            
+
             {/* Dark Overlay */}
             <div className="absolute inset-0 -z-20 bg-[#060b14]/65" />
 
@@ -203,7 +203,7 @@ export default function Hero() {
                             <div className="relative w-full h-full rounded-full overflow-hidden bg-[#060b14]">
 
                                 <Image
-                                    src="/images/Profile.jpeg"
+                                    src="/Images/Profile.jpeg"
                                     alt="Lavanya Poojari"
                                     fill
                                     sizes="(max-width: 639px) 220px, (max-width: 767px) 260px, 360px"
